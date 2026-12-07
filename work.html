@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>My Work | Regina's Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    canvas {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      margin: 20px auto;
+      border-radius: 6px;
+    }
+
+    .work-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 20px auto;
+      border-radius: 6px;
+    }
+
+    .project-link {
+      display: inline-block;
+      background-color: #e8dccb;
+      color: #4c3b2d;
+      padding: 10px 18px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin: 10px 0;
+    }
+
+    .project-link:hover {
+      background-color: #d8c7b1;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>My Informatics Portfolio</h1>
+  <p>Regina Mok | Fall 2026</p>
+</header>
+
+<nav>
+  <a href="index.html">About Me</a>
+  <a href="work.html">My Work</a>
+</nav>
+
+<main>
+
+  <!-- INTRODUCTION -->
+
+  <section>
+    <h2>Welcome to My Work!</h2>
+
+    <p>
+      Welcome to my Informatics portfolio!
+      This page shows some of the projects
+      I completed throughout the semester.
+      I explored coding, digital art,
+      music, and data visualization.
+    </p>
+  </section>
+
+
+  <!-- GENERATIVE ART -->
+
+  <section class="work-card">
+
+    <h2>1. Generative Art</h2>
+
+    <p>
+      For this project, I used p5.js to
+      create colorful circles with different
+      sizes and positions. I used random
+      values to make the artwork unique.
+      I learned how coding can be used
+      to create digital art.
+    </p>
+
+    <h3>My Generative Artwork</h3>
+
+    <canvas
+      id="myArt"
+      width="400"
+      height="400"
+      role="img"
+      aria-label="Colorful overlapping circles
+      with random sizes and positions.">
+    </canvas>
+
+    <script>
+      const canvas = document.getElementById("myArt");
+      const ctx = canvas.getContext("2d");
+
+      ctx.fillStyle = "rgb(240, 240, 240)";
+      ctx.fillRect(0, 0, 400, 400);
+
+      for (let i = 0; i < 80; i++) {
+        const x = Math.random() * 400;
+        const y = Math.random() * 400;
+        const size = 10 + Math.random() * 50;
+
+        const r = Math.floor(100 + Math.random() * 155);
+        const g = Math.floor(100 + Math.random() * 155);
+        const b = Math.floor(100 + Math.random() * 155);
+
+        ctx.beginPath();
+        ctx.arc(x, y, size / 2, 0, Math.PI * 2);
+        ctx.fillStyle =
+          `rgba(${r}, ${g}, ${b}, ${150 / 255})`;
+        ctx.fill();
+      }
+    </script>
+
+    <p>
+      My artwork uses random colors,
+      circle sizes, and positions to
+      create different patterns.
+    </p>
+
+    <a class="project-link"
+       href="https://editor.p5js.org/reginaamok/sketches/xg_QpoBZJ"
+       target="_blank"
+       rel="noopener noreferrer">
+      View My Original p5.js Project
+    </a>
+
+  </section>
+
+
+  <!-- STRUDEL MUSIC -->
+
+  <section class="work-card">
+
+    <h2>2. Strudel Music Project</h2>
+
+    <p>
+      For this project, I used Strudel
+      to create my own music through coding.
+      I combined drums, claps, hi-hats,
+      and different musical notes to create
+      a rhythm and melody. I learned how
+      changing patterns and sounds can
+      make music more interesting.
+    </p>
+
+    <h3>My Strudel Song</h3>
+
+    <p>
+      I created my own beat using code.
+      Click the link below to open my
+      music project and press Play.
+    </p>
+
+    <a class="project-link"
+       href="https://strudel.cc/#c2V0Y3BzKDAuNjUpCnN0YWNrKAogIHMoImJkIH4gYmQgfiIpLmdhaW4oMC42NSksCiAgcygiY3AgfiBjcCIpLmdhaW4oMC40KSwKICBzKCI8W2hoIGhoIGhoIGhoIGhoIGhoIGhoIGhoXSBbaGggaGggfiBoaCBoaCBoaCB+IGhoXT4iKS5nYWluKDAuMiksCiAgbm90ZSgiYzQgZWI0IGc0IGViNCIpLnNvdW5kKCJ0cmlhbmdsZSIpLmdhaW4oMC4zMiksCiAgbm90ZSgiYzMgfiBlYjMgfiIpLnNvdW5kKCJzaW5lIikuZ2FpbigwLjMpCik="
+       target="_blank"
+       rel="noopener noreferrer">
+      Listen to My Strudel Song
+    </a>
+
+  </section>
+
+
+  <!-- R DATA VISUALIZATIONS -->
+
+  <section class="work-card">
+
+    <h2>3. R Data Visualizations</h2>
+
+    <p>
+      For this project, I used R to analyze
+      one of my favorite Netflix shows, You.
+      I created three graphs to explore
+      episode ratings and storylines across
+      all five seasons. This helped me
+      understand how data can reveal patterns.
+    </p>
+
+
+    <!-- GRAPH 1 -->
+
+    <h3>Graph 1: Episode Ratings</h3>
+
+    <img
+      src="01_episode_ratings.png"
+      alt="Histogram showing that most episodes
+      of You received ratings between 7.0
+      and 8.5 out of 10.">
+
+    <p>
+      This histogram shows the distribution
+      of ratings for the Netflix series You.
+      Most episodes received ratings between
+      7.0 and 8.5, with the highest
+      concentration between 7.5 and 8.0.
+      I learned how histograms can show
+      where most values are concentrated.
+    </p>
+
+
+    <!-- GRAPH 2 -->
+
+    <h3>Graph 2: Ratings Over Time</h3>
+
+    <img
+      src="02_ratings_over_time.png"
+      alt="Line graph showing episode ratings
+      generally decreasing across 50 episodes.">
+
+    <p>
+      This line graph shows how ratings
+      changed across 50 episodes of You.
+      The ratings generally decreased over
+      time, especially near the end.
+      I learned how line graphs can show
+      trends and changes in data.
+    </p>
+
+
+    <!-- GRAPH 3 -->
+
+    <h3>Graph 3: Episode Storylines</h3>
+
+    <img
+      src="03_summary_words.png"
+      alt="Bar graph showing keyword mentions
+      in episode descriptions. Joe is
+      mentioned the most.">
+
+    <p>
+      This bar graph compares how often
+      certain words appeared in episode
+      descriptions. Joe appeared the most,
+      with approximately 47 mentions
+      across 50 episodes. I learned how
+      bar graphs can compare different
+      categories of information.
+    </p>
+
+  </section>
+
+
+  <!-- SEMESTER REFLECTION -->
+
+  <section>
+
+    <h2>Semester Reflection</h2>
+
+    <p>
+      Throughout this semester, I learned
+      a lot of new things in Informatics.
+      My favorite project was the R data
+      visualization because I got to analyze
+      one of my favorite shows of all time,
+      You. It was really fun to look at the
+      ratings and see the different patterns
+      in the data. The hardest project for
+      me was Strudel music because I am not
+      very good with music or creating beats.
+      However, I still enjoyed it because
+      we got to use coding to create our
+      own music. One of the most important
+      things I learned in this class was
+      a little bit of everything, including
+      R, HTML, CSS, GitHub, and animations.
+      I think my coding skills improved
+      throughout the semester, especially
+      because I can now use R and create
+      animations, which I find really fun.
+      What surprised me the most about
+      this class was how relaxed and
+      enjoyable it was. I did not expect
+      to have so much fun while learning
+      about coding and technology. I am
+      glad I took this class because it
+      introduced me to different types
+      of programming that I hope to
+      continue using in the future.
+    </p>
+
+  </section>
+
+</main>
+
+<footer>
+  <p>
+    Regina Mok | Informatics Portfolio | 2026
+  </p>
+</footer>
+
+</body>
+</html>
